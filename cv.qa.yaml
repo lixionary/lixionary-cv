@@ -33,7 +33,7 @@ skills:
       impact-based regression selection; flaky-test reduction; defect RCA
   - name: Test automation
     items: >-
-      Playwright, Browser Use, pytest, Selenium, Appium, Cucumber, Rest Assured; Java, Python; STF device farm, Allure;
+      Playwright, Browser Use, pytest, Selenium, Appium, Cucumber, Rest Assured; Java, Python; Android device farms, Allure;
       parallel runs and load balancing on Kubernetes; Bamboo, GitHub Actions
   - name: AI tooling
     items: >-
@@ -60,6 +60,10 @@ experience:
           - >-
             Rebuilt the QA automation framework on Playwright, pytest and Browser Use (AI browser automation).
           - >-
+            Built Lixionary Device Farm alone to replace an STF farm that lacked Android 17
+            support: live phone control in the browser, plus a command that lets test pipelines
+            book phones, queue and install apps.
+          - >-
             Scoped regression to each feature being deployed, using AI tooling that finds potentially impacted
             test cases from the tags and product-flow information embedded in every case.
           - >-
@@ -84,9 +88,9 @@ experience:
         end: Jul 2024
         bullets:
           - >-
-            Reshaped an E2E-heavy suite into a test pyramid: E2E (Appium, Selenium) only for high-priority flows,
-            the rest as integration and unit tests, so runs proved critical flows instead of leaving hundreds of
-            failures to triage.
+            Reshaped an E2E-heavy suite into a test pyramid: E2E (Appium, Selenium) only for
+            high-priority flows, the rest as integration and unit tests, so runs proved critical
+            flows.
           - >-
             Settled what belongs in E2E or integration tests by defining integration points with each team, e.g.
             every operation that publishes or consumes a Kafka event is covered by integration tests.
@@ -96,8 +100,8 @@ experience:
             Cut the flaky-test rate from **30%** to **4%** by hardening E2E tests: retries, fallback element
             locators, and OTP-free test logins agreed with engineering teams.
           - >-
-            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel execution and
-            multithreading in Bamboo CI/CD.
+            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel runs in
+            Bamboo CI/CD.
           - >-
             Balanced test load across Kubernetes runner pods so they finish at similar times, because the slowest
             pod had been setting the length of the whole run.

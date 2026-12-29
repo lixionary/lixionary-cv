@@ -92,6 +92,10 @@ experience:
             Kept escaped defects at **near zero** per release as QA shrank from **41 to 19**,
             supported by faster automated regression and feature-based test scoping.
           - >-
+            Built Lixionary Device Farm alone, in Go and React, to replace an STF farm that lacked
+            Android 17 support: engineers and test pipelines book real Android phones and control
+            them remotely.
+          - >-
             Built in-house test case management to replace SmartBear CucumberStudio, saving
             **$23K** per year.
 
