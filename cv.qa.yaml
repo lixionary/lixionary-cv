@@ -60,9 +60,11 @@ experience:
           - >-
             Rebuilt the QA automation framework on Playwright, pytest and Browser Use (AI browser automation).
           - >-
-            Built Lixionary Device Farm alone to replace an STF farm that lacked Android 17
-            support: live phone control in the browser, plus a command that lets test pipelines
-            book phones, queue and install apps.
+            Built Lixionary Device Farm alone to replace an STF farm without Android 17 support:
+            live phone control in the browser, and a command for test pipelines to book phones and
+            install apps. Traced intermittent USB disconnects through Linux system logs to a
+            stable fix. Demo:
+            [lixionary.com/portfolio/device-farm](https://lixionary.com/portfolio/device-farm)
           - >-
             Scoped regression to each feature being deployed, using AI tooling that finds potentially impacted
             test cases from the tags and product-flow information embedded in every case.
@@ -106,8 +108,8 @@ experience:
             Balanced test load across Kubernetes runner pods so they finish at similar times, because the slowest
             pod had been setting the length of the whole run.
           - >-
-            Built an internal device farm running **28** parallel mobile tests on customized open-source STF; traced
-            intermittent USB disconnects through Linux system logs to reach a stable fix.
+            Built an internal device farm running **28** parallel mobile tests on customized
+            open-source STF.
           - >-
             Shipped internal tools (test data generators and cleaners, Kafka message inspector, onboarding
             automation, Python scripts for Allure reports) that cut setup, debugging and onboarding effort.

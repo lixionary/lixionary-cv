@@ -7,9 +7,11 @@ const escape = (s: string): string =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
-/** Escape, then turn **bold** into <strong>. */
+/** Escape, then turn **bold** into <strong> and [label](https://…) into a link. */
 const inline = (s: string): string =>
-  escape(s.trim()).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  escape(s.trim())
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2">$1</a>');
 
 const join = (parts: Array<string | false | undefined | null>): string =>
   parts.filter(Boolean).join("\n");

@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-/** Text fields accept a tiny Markdown subset: **bold** only. */
+/** Text fields accept a tiny Markdown subset: **bold** and [label](https://…). */
 const text = z.string().min(1);
 
 const role = z.object({

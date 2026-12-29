@@ -77,9 +77,9 @@ experience:
             hours** if ops-blocking, **3 days** otherwise. **100%** of 16–31 tickets a month were
             resolved within SLA, with an RCA per incident.
           - >-
-            Built Lixionary Device Farm alone to replace an STF farm that lacked Android 17
-            support: a Go server and workers over gRPC, a React front end, and live phone screens
-            streamed over WebRTC.
+            Built Lixionary Device Farm alone (Go, gRPC, React, WebRTC) to replace an STF farm
+            that lacked Android 17 support. Demo:
+            [lixionary.com/portfolio/device-farm](https://lixionary.com/portfolio/device-farm)
           - >-
             Built a Gemini-based L1 support agent that reads issues the ops team posts in Google
             Chat and checks them against the runbooks (RAG). It applies the runbook fix itself
