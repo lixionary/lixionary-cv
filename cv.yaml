@@ -34,22 +34,19 @@ skills:
       org design, hiring, performance calibration
   - name: Quality engineering
     items: >-
-      Test pyramid strategy, shifting coverage from E2E to integration and unit tests; in-house
-      test framework, device farm, test case management and
-      metrics dashboards replacing third-party SaaS; test runs in GitHub Actions
+      Test pyramid strategy; in-house test framework, device farm, test case management and
+      metrics dashboards replacing third-party SaaS; GitHub Actions
   - name: Engineering
     items: >-
-      Release management across mobile, backend and web; integration testing; custom two-factor
-      authentication for internal software; remote management of warehouse DWS
-      (dimension-weight scanning) machines
+      Release management across mobile, backend and web; integration testing; custom
+      two-factor authentication for internal software
   - name: Tech stack
     items: >-
       Java, Go, Kafka, MySQL, TiDB, Grafana, Kibana, Quickwit
   - name: AI tooling
     items: >-
-      Claude Code, Antigravity, Claude Design; custom agent skills that standardize AI output;
-      MCP servers for AI-assisted debugging; custom design system; Gemini-based RAG agent with
-      custom skills and tools for L1 production support
+      Claude Code, Antigravity, Claude Design; custom agent skills; MCP servers for
+      AI-assisted debugging; Gemini-based L1 support agent (RAG)
 
 experience:
   - name: Ninja Van
@@ -64,28 +61,23 @@ experience:
         bullets:
           - >-
             Took on all engineering in Indonesia, reporting to the CTO, while leading QA in
-            Indonesia and Vietnam: **36 people** (24 QA, 4 QA managers, 1 engineering manager,
-            5 developers, 2 designers). After the Vietnam site closed in 2025, led the remaining
-            **25** (16 QA, 3 QA managers, 6 developers).
+            Indonesia and Vietnam: **36 people**, then **25** after the Vietnam site closed in
+            2025.
           - >-
-            Owned Ops Hub, the sorting and middle-mile product and one of Ninja Van's **5**
-            product systems: **10+ microservices** in Go and Java on Kafka, MySQL and TiDB.
-            Planned and broke down the work, delegated it across engineers, and owned delivery;
-            also owned QA across all **5** product systems.
+            Owned QA across all **5** product systems and delivery of Ops Hub, the sorting and
+            middle-mile product: **10+ microservices** in Go and Java on Kafka, MySQL and TiDB.
+            Planned and delegated the work.
           - >-
-            Owned the warehouse DWS (dimension-weight scanning) machines and their vendors:
-            managed the machines remotely, made build-vs-buy decisions and negotiated SaaS vendor
-            contracts.
+            Managed warehouse DWS (dimension-weight scanning) machines remotely, along with their
+            vendors.
           - >-
-            After a further retrenchment in Jul 2026, introduced a ticket SLA KPI to keep the
-            smaller team accountable for production issues: **2 hours** if ops-blocking, **3 days**
-            otherwise. From Jul to Nov 2026 the team resolved **100%** of 16–31 tickets a month
-            within SLA; each incident got an RCA from the owning team, presented to all of
-            engineering.
+            Introduced a ticket SLA for production issues after a retrenchment in Jul 2026: **2
+            hours** if ops-blocking, **3 days** otherwise. **100%** of 16–31 tickets a month
+            were resolved within SLA, with an RCA per incident.
           - >-
-            Built a Gemini-based L1 support agent that reads issues the ops team posts in Google
-            Chat and checks them against the runbooks (RAG). It applies the runbook fix itself
-            for known issues and hands the rest to an engineer with a summary.
+            Built a Gemini-based L1 support agent that checks issues posted in Google Chat against
+            the runbooks (RAG), fixes known issues itself and hands the rest to an engineer with a
+            summary.
           - >-
             Rolled out AI-assisted tooling and automated workflows across **5 teams**, cutting
             design, test and implementation cycle times by **67%** on average (e.g. technical
@@ -94,15 +86,14 @@ experience:
             Worked with the business team to guide partner companies through integration with
             Ninja Van.
           - >-
-            Lowered storage cost for the Middle Mile service by keeping some data only for a fixed
-            time and making images **70% smaller** with WebP.
+            Lowered Middle Mile storage cost with a fixed time limit on some data and **70%
+            smaller** WebP images.
           - >-
-            Kept escaped defects at **near zero** per release as QA shrank from **41 to 19**
-            (16 QA, 3 QA managers), matching test scope to a slower, maintenance-mode delivery
-            pace.
+            Kept escaped defects at **near zero** per release as QA shrank from **41 to 19**,
+            supported by faster automated regression and feature-based test scoping.
           - >-
-            Built an in-house test case management system that replaced SmartBear
-            CucumberStudio, saving **$23K** per year.
+            Built in-house test case management to replace SmartBear CucumberStudio, saving
+            **$23K** per year.
 
       - title: QA Manager
         start: May 2020
@@ -110,32 +101,28 @@ experience:
         bullets:
           - >-
             Grew and led a QA-only organization of **41 engineers** (3 QA managers, 8 direct
-            reports) at peak.
+            reports) at peak; set test strategy and ran performance reviews, calibration and
+            promotions.
           - >-
-            Helped open the Palestine tech lab to hire the strong talent found there, and brought
-            on Russian contractors who stayed **4** years; worked with tech labs in India and
-            Vietnam and with teams in Singapore.
+            Helped open the Palestine tech lab, and worked with labs in India and Vietnam and
+            teams in Singapore.
           - >-
             Reshaped an E2E-heavy suite into a test pyramid: E2E (Appium, Selenium) only for
-            high-priority flows, the rest as cheaper integration and unit tests. Engineers gained
-            time to keep the suite healthy, so runs proved critical flows instead of leaving
-            hundreds of failures to triage.
+            high-priority flows, the rest as cheaper integration and unit tests, so runs proved
+            critical flows.
           - >-
             Cut the flaky-test rate from **30%** to **4%** by hardening E2E tests: retries,
             fallback element locators, and OTP-free test logins agreed with engineering teams.
           - >-
-            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel
-            execution and multithreading in Bamboo CI/CD.
+            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel runs in
+            Bamboo CI/CD.
           - >-
-            Built an internal device farm running **28** parallel mobile tests on a customized
-            build of open-source STF (Smartphone Test Farm).
+            Built an internal device farm running **28** parallel mobile tests on customized
+            open-source STF.
           - >-
             Shipped internal tools (test data generators and cleaners, Kafka message inspector,
             onboarding automation, Python scripts for Allure reports) that cut setup, debugging
             and onboarding effort.
-          - >-
-            Set QA workflow guidelines and test strategy; ran performance reviews, calibration
-            and promotions.
 
       - title: Senior Software Engineer
         tag: Backend
@@ -144,15 +131,14 @@ experience:
         bullets:
           - >-
             Moved from frontend to backend and led **5 engineers** on the Middle Mile service,
-            which connects warehouses and handles **1M+ parcels per day** across Singapore,
-            Indonesia, Malaysia, Vietnam and the Philippines (Java, Kafka, MySQL, TiDB, Grafana,
-            Kibana).
+            which connects warehouses and handles **1M+ parcels per day** across 5 countries
+            (Java, Kafka, MySQL, TiDB).
           - >-
             Delivered the inter-warehouse network, linking warehouses and separating main hubs
             from stations.
           - >-
-            Architected reporting microservices and ETL batch pipelines for customer financial
-            reconciliation, delivering accurate, configurable and reliable reports.
+            Architected reporting microservices and ETL pipelines for customer financial
+            reconciliation.
 
       - title: Software Engineer
         tag: Frontend
