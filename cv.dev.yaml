@@ -10,10 +10,6 @@ basics:
   name: Felix Soewito
   headline: Engineering Leader · Backend Systems, Delivery and Quality
   location: Jakarta, Indonesia
-  email: felix.soewito@gmail.com
-  links:
-    - label: linkedin.com/in/felix-soewito
-      url: https://www.linkedin.com/in/felix-soewito/
 
 summary: >-
   Engineering leader with 10+ years in logistics technology at Ninja Van, from engineer to Head of
@@ -28,7 +24,7 @@ highlights:
   - value: 10+
     label: microservices owned across sorting and middle mile
   - value: 70%
-    label: storage cost cut by redesigning Middle Mile data retention
+    label: smaller Middle Mile images after converting them to WebP
   - value: 67%
     label: average cycle-time cut from AI-assisted workflows
 
@@ -95,8 +91,8 @@ experience:
             Worked with the business team to guide partner companies through integration with
             Ninja Van.
           - >-
-            Redesigned data retention policies for the Middle Mile service, cutting storage cost
-            by **70%**.
+            Lowered Middle Mile storage cost with a fixed time limit on some data and **70% smaller**
+            WebP images.
 
       - title: QA Manager
         start: May 2020

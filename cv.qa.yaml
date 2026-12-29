@@ -1,57 +1,50 @@
-# QA-focused version of cv.yaml (the master). Edit the master first, then carry changes here.
-# CV content. Edit this file, then run `npm run build`.
-# Text fields support **bold** for emphasis (use it for numbers).
-# Lists are newest first.
+# QA version of the CV. Build: npx tsx src/build.ts cv.qa.yaml
+# Rebuilt from the 17 Dec 2026 QA PDF, then updated 26 Dec 2026. No contact details on purpose.
 
 meta:
-  accent: "#1D4E89"   # try #0F5C4E (teal), #7A2E3A (burgundy), #2B2F36 (charcoal)
+  accent: "#1D4E89"
 
 basics:
   name: Felix Soewito
-  headline: Engineering Leader · Quality Engineering and Test Automation
+  headline: Quality Engineering Leader · Test Automation and Strategy
   location: Jakarta, Indonesia
-  email: felix.soewito@gmail.com
-  links:
-    - label: linkedin.com/in/felix-soewito
-      url: https://www.linkedin.com/in/felix-soewito/
 
 summary: >-
-  Engineering leader with 10+ years in logistics technology at Ninja Van, from QA automation
-  engineer to Head of Engineering and QA reporting to the CTO. Built and led a 41-person QA
-  organization, reshaped testing into a pyramid that cut flaky tests from 30% to 4%, and replaced
-  third-party SaaS with in-house tooling. Backend background in middle-mile systems serving 1M+
-  parcels per day. Led an AI-assisted workflow rollout that cut cycle times by 67% on average.
+  Quality engineering leader with 10+ years in logistics technology at Ninja Van, from QA automation
+  engineer to Head of Engineering and QA reporting to the CTO. Reshaped testing into a pyramid that cut
+  flaky tests from 30% to 4%, cut regression runtime from 4h to 0.5–1h, and scoped regression to each
+  feature with AI-assisted test selection. Built and led a 41-person QA organization. Backend background
+  in middle-mile systems serving 1M+ parcels per day.
 
 highlights:
-  - value: "41"
-    label: QA engineers at peak, incl. 3 managers
+  - value: 92%
+    label: automation coverage across 23K test cases
   - value: 30% → 4%
     label: flaky-test rate after a test-pyramid reshape and E2E hardening
   - value: 4h → 1h
     label: regression runtime with containerized parallel execution
-  - value: $23K
-    label: saved per year by replacing SaaS test management in-house
+  - value: "41"
+    label: QA engineers at peak, incl. 3 managers
 
 skills:
-  - name: Leadership
+  - name: Test strategy
     items: >-
-      Roadmap, KPI and budget ownership; build-vs-buy decisions and SaaS vendor negotiation;
-      org design, hiring, performance calibration; incident SLAs and RCA reviews
-  - name: Quality engineering
-    items: >-
-      Test pyramid strategy, shifting coverage from E2E to integration and unit tests; in-house
-      test framework, device farm, test case management and metrics dashboards replacing
-      third-party SaaS; test runs in GitHub Actions
+      Test pyramid across E2E, integration and unit tests; integration scope defined per service;
+      impact-based regression selection; flaky-test reduction; defect RCA
   - name: Test automation
     items: >-
-      Java, Python, Cucumber, Selenium, Appium, Rest Assured, STF, Allure, Bamboo, GitHub Actions
+      Playwright, Browser Use, pytest, Selenium, Appium, Cucumber, Rest Assured; Java, Python; STF device farm, Allure;
+      parallel runs and load balancing on Kubernetes; Bamboo, GitHub Actions
   - name: AI tooling
     items: >-
-      Claude Code, custom agent skills that standardize AI output; MCP servers for AI-assisted
+      AI-assisted test selection; Claude Code and custom agent skills; MCP servers for AI-assisted
       debugging; Gemini-based RAG agent for L1 production support
   - name: Tech stack
+    items: Java, Go, Kafka, MySQL, TiDB, Grafana, Kibana, Quickwit
+  - name: Leadership
     items: >-
-      Java, Go, Kafka, MySQL, TiDB, Grafana, Kibana, Quickwit
+      Roadmap, KPI and budget ownership; hiring and performance calibration; build-vs-buy
+      decisions and SaaS vendor negotiation
 
 experience:
   - name: Ninja Van
@@ -65,65 +58,58 @@ experience:
         end: Nov 2026
         bullets:
           - >-
-            Took on all engineering in Indonesia, reporting to the CTO, while leading QA in
-            Indonesia and Vietnam: **36 people** (24 QA, 4 QA managers, 1 engineering manager,
-            5 developers, 2 designers). After the Vietnam site closed in 2025, led the remaining
-            **25** (16 QA, 3 QA managers, 6 developers).
+            Rebuilt the QA automation framework on Playwright, pytest and Browser Use (AI browser automation).
           - >-
-            Owned QA across all **5** product systems, plus delivery of Ops Hub, the sorting and
-            middle-mile product: **10+ microservices** in Go and Java on Kafka, MySQL and TiDB.
+            Scoped regression to each feature being deployed, using AI tooling that finds potentially impacted
+            test cases from the tags and product-flow information embedded in every case.
           - >-
-            After a further retrenchment in Jul 2026, introduced a ticket SLA KPI to keep the
-            smaller team accountable for production issues: **2 hours** if ops-blocking, **3 days**
-            otherwise. From Jul to Nov 2026 the team resolved **100%** of 16–31 tickets a month
-            within SLA; each incident got an RCA from the owning team, presented to all of
-            engineering.
+            Kept escaped defects at **near zero** per release as QA shrank from **41 to 19** (16 QA, 3 QA
+            managers), supported by faster automated regression and feature-based test scoping.
           - >-
-            Rolled out AI-assisted tooling and automated workflows across **5 teams**, cutting
-            design, test and implementation cycle times by **67%** on average (e.g. technical
-            design docs from 3 days to 1).
+            Built in-house test case management to replace SmartBear CucumberStudio, saving **$23K** per year.
           - >-
-            Kept escaped defects at **near zero** per release as QA shrank from **41 to 19**
-            (16 QA, 3 QA managers), matching test scope to a slower, maintenance-mode delivery
-            pace.
+            Rolled out AI-assisted tooling and automated workflows across **5 teams**, cutting design, test and
+            implementation cycle times by **67%** on average (e.g. technical design docs from 3 days to 1).
           - >-
-            Built an in-house test case management system that replaced SmartBear
-            CucumberStudio, saving **$23K** per year.
+            Introduced a ticket SLA for production issues: **2 hours** if ops-blocking, **3 days** otherwise. From
+            Jul to Nov 2026 the team resolved **100%** of 16–31 tickets a month within SLA, with an RCA for
+            each incident.
           - >-
-            Owned the warehouse DWS (dimension-weight scanning) machines and their vendors:
-            managed the machines remotely, made build-vs-buy decisions and negotiated SaaS vendor
-            contracts.
+            Led all engineering in Indonesia and QA in Indonesia and Vietnam: **36 people**, then **25** after
+            the Vietnam site closed in 2025. Owned QA across all **5** product systems and delivery of Ops Hub
+            (sorting and middle mile): **10+ microservices** in Go and Java on Kafka, MySQL and TiDB.
 
       - title: QA Manager
         start: May 2020
         end: Jul 2024
         bullets:
           - >-
-            Grew and led a QA-only organization of **41 engineers** (3 QA managers, 8 direct
-            reports) at peak.
+            Reshaped an E2E-heavy suite into a test pyramid: E2E (Appium, Selenium) only for high-priority flows,
+            the rest as integration and unit tests, so runs proved critical flows instead of leaving hundreds of
+            failures to triage.
           - >-
-            Helped open the Palestine tech lab and brought on Russian contractors who stayed **4**
-            years; worked with tech labs in India and Vietnam and teams in Singapore.
+            Settled what belongs in E2E or integration tests by defining integration points with each team, e.g.
+            every operation that publishes or consumes a Kafka event is covered by integration tests.
           - >-
-            Reshaped an E2E-heavy suite into a test pyramid: E2E (Appium, Selenium) only for
-            high-priority flows, the rest as integration and unit tests, so runs proved critical
-            flows instead of leaving hundreds of failures to triage.
+            Raised automation coverage to **92%** across **23K** test cases (Appium, Selenium, Rest Assured).
           - >-
-            Cut the flaky-test rate from **30%** to **4%** by hardening E2E tests: retries,
-            fallback element locators, and OTP-free test logins agreed with engineering teams.
+            Cut the flaky-test rate from **30%** to **4%** by hardening E2E tests: retries, fallback element
+            locators, and OTP-free test logins agreed with engineering teams.
           - >-
-            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel
-            execution and multithreading in Bamboo CI/CD.
+            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel execution and
+            multithreading in Bamboo CI/CD.
           - >-
-            Built an internal device farm running **28** parallel mobile tests on a customized
-            build of open-source STF (Smartphone Test Farm).
+            Balanced test load across Kubernetes runner pods so they finish at similar times, because the slowest
+            pod had been setting the length of the whole run.
           - >-
-            Shipped internal tools (test data generators and cleaners, Kafka message inspector,
-            onboarding automation, Python scripts for Allure reports) that cut setup, debugging
-            and onboarding effort.
+            Built an internal device farm running **28** parallel mobile tests on customized open-source STF; traced
+            intermittent USB disconnects through Linux system logs to reach a stable fix.
           - >-
-            Set QA workflow guidelines and test strategy; ran performance reviews, calibration
-            and promotions.
+            Shipped internal tools (test data generators and cleaners, Kafka message inspector, onboarding
+            automation, Python scripts for Allure reports) that cut setup, debugging and onboarding effort.
+          - >-
+            Grew and led a QA-only organization of **41 engineers** (3 QA managers, 8 direct reports) at peak; set
+            QA guidelines and test strategy, and worked with tech labs in Vietnam, India and Palestine.
 
       - title: Senior Software Engineer
         tag: Backend
@@ -131,28 +117,23 @@ experience:
         end: Apr 2020
         bullets:
           - >-
-            Moved from frontend to backend and led **5 engineers** on the Middle Mile service,
-            which connects warehouses and handles **1M+ parcels per day** across 5 countries
-            (Java, Kafka, MySQL, TiDB).
-          - >-
-            Delivered the inter-warehouse network, linking warehouses and separating main hubs
-            from stations.
+            Led **5 engineers** on the Middle Mile service, which connects warehouses and handles **1M+ parcels
+            per day** across 5 countries (Java, Kafka, MySQL, TiDB).
 
       - title: Software Engineer
         tag: Frontend
         start: Oct 2016
         end: Jul 2018
         bullets:
-          - >-
-            Built and maintained web application features in PHP and AngularJS.
+          - Built and maintained web application features in PHP and AngularJS.
 
       - title: QA Automation Engineer
         start: Apr 2016
         end: Oct 2016
         bullets:
           - >-
-            Built a custom test automation framework in Java with Cucumber, Selenium, Appium and
-            Rest Assured, running web, mobile and API tests in Bamboo CI/CD.
+            Built a custom test automation framework in Java with Cucumber, Selenium, Appium and Rest Assured,
+            running web, mobile and API tests in Bamboo CI/CD.
 
   - name: Kartuku
     location: Jakarta, Indonesia
