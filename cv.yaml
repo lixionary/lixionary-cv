@@ -68,10 +68,11 @@ experience:
             middle-mile product: **10+ microservices** in Go and Java on Kafka, MySQL and TiDB.
             Planned and delegated the work.
           - >-
-            Managed the team building in-house software to replace the vendor's on DWS
-            (dimension-weight scanning) machines. Its custom stereo camera driver samples **10
-            times a second**, enough to scan about **1 parcel per second**. Also managed the
-            machines remotely, along with their vendors.
+            Managed the team that built in-house software to replace the vendor's on DWS
+            (dimension-weight scanning) machines, rolled out to production country by country.
+            Helped debug the slow stereo camera; the team's custom driver now samples **10 times a
+            second**, enough to scan about **1 parcel per second**. Also managed the machines
+            remotely, along with their vendors.
           - >-
             Introduced a ticket SLA for production issues: **2 hours** if ops-blocking, **3 days**
             otherwise. From Jul to Nov 2026 the team resolved **100%** of 16–31 tickets a month

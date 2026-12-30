@@ -90,9 +90,10 @@ experience:
             systems and delivery of Ops Hub (sorting and middle mile): **10+ microservices** in Go
             and Java on Kafka, MySQL and TiDB.
           - >-
-            Managed the team building in-house software to replace the vendor's on warehouse DWS
-            machines. Its custom stereo camera driver samples **10 times a second**, enough to
-            scan about **1 parcel per second**.
+            Managed the team that built in-house software to replace the vendor's on warehouse DWS
+            machines, rolled out to production country by country. Helped debug the slow stereo
+            camera; the team's custom driver now samples **10 times a second**, enough to scan
+            about **1 parcel per second**.
 
       - title: QA Manager
         start: May 2020
@@ -114,8 +115,7 @@ experience:
             Cut regression runtime from **4h** to **0.5–1h** with containerized parallel runs in
             Bamboo CI/CD.
           - >-
-            Balanced test load across Kubernetes runner pods so they finish at similar times, because the slowest
-            pod had been setting the length of the whole run.
+            Balanced test load across Kubernetes runner pods, as the slowest pod set the length of the whole run.
           - >-
             Built an internal device farm running **28** parallel mobile tests on customized
             open-source STF.
