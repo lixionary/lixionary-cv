@@ -71,9 +71,9 @@ experience:
             Managed warehouse DWS (dimension-weight scanning) machines remotely, along with their
             vendors.
           - >-
-            Introduced a ticket SLA for production issues after a retrenchment in Jul 2026: **2
-            hours** if ops-blocking, **3 days** otherwise. **100%** of 16–31 tickets a month
-            were resolved within SLA, with an RCA per incident.
+            Introduced a ticket SLA for production issues: **2 hours** if ops-blocking, **3 days**
+            otherwise. From Jul to Nov 2026 the team resolved **100%** of 16–31 tickets a month
+            within SLA, with an RCA for each incident.
           - >-
             Built a Gemini-based L1 support agent that checks issues posted in Google Chat against
             the runbooks (RAG), fixes known issues itself and hands the rest to an engineer with a
