@@ -68,8 +68,10 @@ experience:
             middle-mile product: **10+ microservices** in Go and Java on Kafka, MySQL and TiDB.
             Planned and delegated the work.
           - >-
-            Managed warehouse DWS (dimension-weight scanning) machines remotely, along with their
-            vendors.
+            Worked on in-house software to replace the vendor's on DWS (dimension-weight scanning)
+            machines, which use a stereo camera and scale to photograph, measure and weigh a
+            parcel in **1 second**, speeding up sorting. Managed the machines remotely, along with
+            their vendors.
           - >-
             Introduced a ticket SLA for production issues: **2 hours** if ops-blocking, **3 days**
             otherwise. From Jul to Nov 2026 the team resolved **100%** of 16–31 tickets a month
@@ -78,6 +80,9 @@ experience:
             Built a Gemini-based L1 support agent that checks issues posted in Google Chat against
             the runbooks (RAG), fixes known issues itself and hands the rest to an engineer with a
             summary.
+          - >-
+            Built a RAG application for product knowledge, later integrated with in-house test
+            case management.
           - >-
             Rolled out AI-assisted tooling and automated workflows across **5 teams**, cutting
             design, test and implementation cycle times by **67%** on average (e.g. technical
@@ -124,9 +129,8 @@ experience:
             Built an internal device farm running **28** parallel mobile tests on customized
             open-source STF.
           - >-
-            Shipped internal tools (test data generators and cleaners, Kafka message inspector,
-            onboarding automation, Python scripts for Allure reports) that cut setup, debugging
-            and onboarding effort.
+            Shipped internal tools for test data, Kafka message inspection, onboarding and Allure
+            reports.
 
       - title: Senior Software Engineer
         tag: Backend
@@ -169,8 +173,8 @@ experience:
         end: "2016"
         bullets:
           - >-
-            Built Electronic Data Capture (EDC) payment terminal software with the Ingenico SDK
-            and payment gateway integrations in Java Spring Boot.
+            Built EDC payment terminal software (Ingenico SDK) and payment gateway integrations in
+            Spring Boot.
 
 education:
   - school: Bandung Institute of Technology

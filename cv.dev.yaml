@@ -70,8 +70,10 @@ experience:
             Planned and broke down the work, delegated it across engineers, and owned delivery;
             also owned QA across all **5** product systems.
           - >-
-            Managed warehouse DWS (dimension-weight scanning) machines remotely, along with their
-            vendors.
+            Worked on in-house software to replace the vendor's on DWS (dimension-weight scanning)
+            machines, which use a stereo camera and scale to photograph, measure and weigh a
+            parcel in **1 second**, speeding up sorting. Managed the machines remotely, along with
+            their vendors.
           - >-
             Introduced a ticket SLA for production issues: **2 hours** if ops-blocking, **3 days**
             otherwise. From Jul to Nov 2026 the team resolved **100%** of 16–31 tickets a month
@@ -81,9 +83,12 @@ experience:
             that lacked Android 17 support. Demo:
             [lixionary.com/portfolio/device-farm](https://lixionary.com/portfolio/device-farm)
           - >-
-            Built a Gemini-based L1 support agent that reads issues the ops team posts in Google
-            Chat and checks them against the runbooks (RAG). It applies the runbook fix itself
-            for known issues and hands the rest to an engineer with a summary.
+            Built a Gemini-based L1 support agent that checks issues posted in Google Chat against
+            the runbooks (RAG), fixes known issues itself and hands the rest to an engineer with a
+            summary.
+          - >-
+            Built a RAG application for product knowledge, later integrated with in-house test
+            case management.
           - >-
             Rolled out AI-assisted tooling and automated workflows across **5 teams**, cutting
             design, test and implementation cycle times by **67%** on average (e.g. technical
@@ -104,15 +109,14 @@ experience:
             at peak; ran performance reviews, calibration and promotions.
           - >-
             Reshaped an E2E-heavy suite into a test pyramid: E2E (Appium, Selenium) only for
-            high-priority flows, the rest as cheaper integration and unit tests. Engineers gained
-            time to keep the suite healthy, so runs proved critical flows instead of leaving
-            hundreds of failures to triage.
+            high-priority flows, the rest as cheaper integration and unit tests, so runs proved
+            critical flows.
           - >-
             Cut the flaky-test rate from **30%** to **4%** by hardening E2E tests: retries,
             fallback element locators, and OTP-free test logins agreed with engineering teams.
           - >-
-            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel
-            execution and multithreading in Bamboo CI/CD.
+            Cut regression runtime from **4h** to **0.5–1h** with containerized parallel runs in
+            Bamboo CI/CD.
           - >-
             Shipped internal tools (test data generators and cleaners, Kafka message inspector,
             onboarding automation, Python scripts for Allure reports) that cut setup, debugging
@@ -125,9 +129,8 @@ experience:
         bullets:
           - >-
             Moved from frontend to backend and led **5 engineers** on the Middle Mile service,
-            which connects warehouses and handles **1M+ parcels per day** across Singapore,
-            Indonesia, Malaysia, Vietnam and the Philippines (Java, Kafka, MySQL, TiDB, Grafana,
-            Kibana).
+            which connects warehouses and handles **1M+ parcels per day** across 5 countries
+            (Java, Kafka, MySQL, TiDB).
           - >-
             Delivered the inter-warehouse network, linking warehouses and separating main hubs
             from stations.
